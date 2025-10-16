@@ -49,7 +49,7 @@ A responsive and interactive profile card showcasing personal information, built
 
 ```
 Stage 0/
-├── card.html          # Main HTML structure
+├── index.html         # Main HTML structure (entry point)
 ├── card.css           # Responsive CSS styles
 ├── card.js            # JavaScript functionality
 ├── README.md          # Project documentation
@@ -62,7 +62,7 @@ Stage 0/
 ## 🚀 Getting Started
 
 1. **Clone or download** the project files
-2. **Open** `card.html` in a web browser
+2. **Open** `index.html` in a web browser
 3. **Resize** the browser window to see responsive behavior
 4. **Interact** with the profile image and social links
 
