@@ -1,0 +1,273 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    padding: 10px;
+    font-family: 'prompt', sans-serif;
+    background-color: rgb(245, 241, 236);
+    margin: 0;
+    min-height: 100vh;
+}
+
+article[data-testid="test-profile-card"] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+}
+
+/* Mobile-first approach - default styles */
+
+figure[data-testid="test-user-avatar"]>img {
+    width: 20rem;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(63, 89, 175, 0.2);
+    animation-name: E-Dave;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: backwards;
+}
+
+@keyframes E-Dave {
+    0% {
+        scale: 0.8;
+    }
+    60% {
+        scale: 0.9;
+    }
+    100% {
+        scale: 0.8;
+    }
+}
+
+h5 {
+    text-decoration-line: underline;
+    text-decoration-color: blueviolet;
+}
+
+section ul{
+    text-align: left;
+}
+
+/* Tablet and Desktop Responsive Layout */
+@media screen and (min-width: 768px) {
+    article[data-testid="test-profile-card"] {
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 3rem;
+        padding: 2rem;
+        background: rgba(255, 255, 255, 0.8);
+        border-radius: 20px;
+        box-shadow: 0 8px 32px rgba(63, 89, 175, 0.1);
+        -webkit-backdrop-filter: blur(10px);
+        backdrop-filter: blur(10px);
+    }
+    
+    figure[data-testid="test-user-avatar"] {
+        flex-shrink: 0;
+        margin: 0;
+    }
+    
+    figure[data-testid="test-user-avatar"]>img {
+        width: 18rem;
+        transition: transform 0.3s ease-in-out;
+    }
+    
+    figure[data-testid="test-user-avatar"]>img:hover {
+        transform: scale(1.05);
+    }
+    
+    .card-content {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+    
+    h2[data-testid="test-user-name"] {
+        margin: 0 0 1rem 0 !important;
+        text-align: left;
+        font-size: 2.5rem !important;
+    }
+    
+    h4 {
+        margin: 0 0 0.5rem 0;
+        text-align: left;
+    }
+    
+    div[data-testid="test-user-time"] {
+        margin: 0 0 1rem 0 !important;
+        width: fit-content;
+    }
+    
+    p[data-testid="test-user-bio"] {
+        margin: 0 !important;
+        text-align: left !important;
+        line-height: 1.6;
+    }
+    
+    nav {
+        margin: 0;
+    }
+    
+    nav div[data-testid="test-user-social-links"] h6 {
+        text-align: left !important;
+        margin-bottom: 1rem !important;
+    }
+    
+    section {
+        margin: 0;
+    }
+    
+    section h5 {
+        margin: 0 0 0.5rem 0;
+        text-align: left;
+    }
+    
+    section ul {
+        margin: 0;
+        padding-left: 1.5rem;
+    }
+}
+
+/* Desktop Large Screens */
+@media screen and (min-width: 1024px) {
+    article[data-testid="test-profile-card"] {
+        gap: 4rem;
+        padding: 3rem;
+    }
+    
+    figure[data-testid="test-user-avatar"]>img {
+        width: 22rem;
+    }
+    
+    h2[data-testid="test-user-name"] {
+        font-size: 3rem !important;
+    }
+    
+    .card-content {
+        gap: 2rem;
+    }
+}
+
+/* Smooth transitions for all interactive elements */
+h2, h4, h5, h6, p, div, section, nav {
+    transition: all 0.3s ease-in-out;
+}
+
+/* Enhanced hover effects for social links */
+nav a {
+    transition: transform 0.2s ease-in-out, color 0.2s ease-in-out;
+}
+
+nav a:hover {
+    transform: translateY(-2px);
+}
+
+/* Mobile centering and sizing */
+@media screen and (max-width: 767px) {
+    article[data-testid="test-profile-card"] {
+        text-align: center;
+        padding: 1rem;
+    }
+    
+    h2[data-testid="test-user-name"] {
+        text-align: center !important;
+        margin: 1rem auto !important;
+    }
+    
+    h4 {
+        text-align: center;
+        margin: 1rem auto 0.5rem auto;
+    }
+    
+    div[data-testid="test-user-time"] {
+        margin: 0 auto 1rem auto !important;
+        text-align: center;
+        width: fit-content;
+    }
+    
+    p[data-testid="test-user-bio"] {
+        text-align: center !important;
+        margin: 1rem auto !important;
+    }
+    
+    nav {
+        text-align: center;
+        margin: 1rem auto;
+    }
+    
+    nav div[data-testid="test-user-social-links"] {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    nav div[data-testid="test-user-social-links"] h6 {
+        text-align: center !important;
+        margin-bottom: 0.5rem !important;
+    }
+    
+    nav div[data-testid="test-user-social-links"] a {
+        display: inline-block;
+        margin: 0 0.5rem;
+    }
+    
+    section {
+        text-align: center;
+        margin: 1rem auto;
+        max-width: 300px;
+    }
+    
+    section h5 {
+        text-align: center;
+        margin: 0 0 0.5rem 0;
+    }
+    
+    section ul {
+        text-align: center;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    section ul li {
+        margin: 0.25rem 0;
+        padding: 0.25rem;
+        background: rgba(255, 255, 255, 0.3);
+        border-radius: 5px;
+        display: inline-block;
+        min-width: 200px;
+    }
+}
+
+/* Responsive text sizing */
+@media screen and (max-width: 480px) {
+    figure[data-testid="test-user-avatar"]>img {
+        width: 15rem;
+    }
+    
+    h2[data-testid="test-user-name"] {
+        font-size: 1.5rem !important;
+    }
+    
+    article[data-testid="test-profile-card"] {
+        padding: 0.5rem;
+    }
+    
+    section {
+        max-width: 280px;
+    }
+    
+    section ul li {
+        min-width: 180px;
+        font-size: 0.9rem;
+    }
+}
